@@ -1,0 +1,59 @@
+{
+  "_note": "页面定位表。抖音改版后先改这里（每个值可以是字符串或候选数组，按顺序试）。改完重启 DSH 生效。",
+  "userAgent": {
+    "mobile": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1"
+  },
+  "home": {
+    "url": "https://www.douyin.com/",
+    "loginButtonTexts": ["登录", "登录/注册"],
+    "loggedInMarkers": [
+      "a[href*='/user/self']",
+      "[data-e2e='user-avatar']",
+      "[data-e2e='user-info']"
+    ],
+    "loginModalMarkers": [
+      "[data-e2e='login-panel']",
+      "[class*='login-panel']",
+      "text=扫码登录"
+    ]
+  },
+  "creator": {
+    "base": "https://creator.douyin.com/",
+    "directUrls": {
+      "overview": ["https://creator.douyin.com/creator-micro/data-center/operation"],
+      "home": ["https://creator.douyin.com/creator-micro/home"],
+      "works": ["https://creator.douyin.com/creator-micro/content/manage"],
+      "fans": ["https://creator.douyin.com/creator-micro/data-center/operation"]
+    },
+    "navText": {
+      "overview": ["数据总览", "数据中心", "总览"],
+      "home": ["首页"],
+      "works": ["内容管理", "作品管理", "管理作品"],
+      "fans": ["粉丝数据", "粉丝画像", "粉丝"]
+    },
+    "nickname": [
+      "[data-e2e='user-name']",
+      "[data-e2e='creator-nickname']",
+      "[class*='nickname']"
+    ]
+  },
+  "search": {
+    "urlTemplate": "https://www.douyin.com/search/{kw}?type=video",
+    "sortTexts": {
+      "综合": ["综合排序", "综合"],
+      "最新": ["最新发布", "最新"],
+      "点赞": ["最多点赞", "点赞最多"]
+    },
+    "videoLink": "a[href*='/video/']"
+  },
+  "video": {
+    "desc": ["[data-e2e='video-desc']", "[data-e2e='video-desc-text']"],
+    "author": ["[data-e2e='video-author-name']", "[data-e2e='user-name']"],
+    "likeCount": ["[data-e2e='video-like-count']", "[data-e2e='like-count']"],
+    "commentCount": ["[data-e2e='feed-comment-count']", "[data-e2e='comment-count']"],
+    "commentIcon": ["[data-e2e='feed-comment-icon']", "[data-e2e='comment-icon']", "button[aria-label*='评论']"],
+    "commentPanel": ["[data-e2e='comment-list']", "[data-e2e='comment-panel']", "[class*='comment-list']"],
+    "commentItem": ["[data-e2e='comment-item']", "[class*='comment-item']"],
+    "commentInput": ["[data-e2e='comment-input']", "input[placeholder*='评论']"]
+  }
+}

@@ -1,0 +1,25 @@
+# 依赖
+node_modules/
+
+# 本地 DSH 数据目录（登录态、快照、缓存、日志）——不要提交
+douyin-ops/
+browser-profile/
+snapshots.jsonl
+state.json
+config.json
+cache/
+debug/
+drafts/
+logs/
+*.log
+
+# 本地导出 / 调试
+_dump.txt
+
+# 环境与编辑器
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,12 @@
+# dsh-douyin-ops —— 插件自带的 bundle patch
+# 装好之后 profile 的 dsh.profile.bundles 里列出本包名即生效：
+#   dsh plugin --profile web add github:balukaisacat/douyin-insights
+# 默认值都在 Config schema 里；这里的 config 只做默认示例，改设置走设置页或 config.json。
+- insert:
+    - id: douyin-ops
+      name: dsh-douyin-ops
+      config:
+        dailySnapshot: false
+        snapshotTime: "23:00"
+        showBrowser: true
+        frames: 9
